@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Protocolo de 21 Dias | Transforme Caos em Clareza</title>
+    <meta name="description" content="Crie hábitos poderosos em 21 dias com nosso protocolo transformador. Conquiste clareza mental, produtividade real e controle da sua vida." />
+    <meta name="author" content="Protocolo de 21 Dias" />
+
+    <meta property="og:title" content="Protocolo de 21 Dias | Transforme Caos em Clareza" />
+    <meta property="og:description" content="Crie hábitos poderosos em 21 dias. Sistema científico e comprovado de transformação pessoal." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@lovable_dev" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
